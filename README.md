@@ -1,8 +1,10 @@
 # labelbudget
 
+> **About this fork.** This is a fork of [SlateGitOrg/labelbudget](https://github.com/SlateGitOrg/labelbudget), MIT-licensed, by Sneha Chandra and SlateGit. The code, tests and results below are the upstream project's work; this fork changes only this note, the CI badge and the repository links. See the commit history for authorship.
+
 An active-learning benchmark that reports labels-to-target-accuracy with variance across seeds, next to the random baseline.
 
-[![ci](https://github.com/SlateGitOrg/labelbudget/actions/workflows/ci.yml/badge.svg)](https://github.com/SlateGitOrg/labelbudget/actions/workflows/ci.yml)
+[![ci](https://github.com/waveweaver/labelbudget/actions/workflows/ci.yml/badge.svg)](https://github.com/waveweaver/labelbudget/actions/workflows/ci.yml)
 
 ## Why
 
@@ -39,7 +41,7 @@ flowchart LR
 Requires Python 3.11+ and nothing else.
 
 ```bash
-git clone https://github.com/SlateGitOrg/labelbudget.git
+git clone https://github.com/waveweaver/labelbudget.git
 cd labelbudget
 python -m unittest discover -s tests -v   # 25 tests
 python -m src.demo                        # 30-seed benchmark, guard and budget report
